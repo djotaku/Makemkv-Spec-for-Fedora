@@ -20,7 +20,7 @@ if   [ "$1" != "nobuild" ] \
 	mver=$(cat makemkv.spec | grep Version\: | cut -d" " -f9)
 	rver=$(cat makemkv.spec | grep Release\: | cut -d" " -f9 | sed -e 's/%{?dist}//')
 	
-	mock -r fedora-$frel-x86_64-rpmfusion_nonfree --sources=. --spec=makemkv.spec
+	mock -r fedora+rpmfusion_nonfree-$frel-x86_64 --sources=. --spec=makemkv.spec
 	
 	cp /var/lib/mock/fedora-$frel-x86_64/result/makemkv-$mver-$rver.fc$frel.*.rpm .
 	echo "Copied RPM to current directory. Enter sudo-password to install using DNF. Press Ctrl-c to cancel installation."
