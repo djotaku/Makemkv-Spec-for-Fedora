@@ -9,7 +9,7 @@
 %global __requires_exclude ^lib(%{_privatelibs})\\.so.*
 
 Name:           makemkv
-Version:        1.18.3
+Version:        2.1.0
 Release:        1%{?dist}
 Summary:        A format converter ("transcoder") for proprietary media
 
@@ -97,6 +97,9 @@ desktop-file-validate %{buildroot}/%{_datadir}/applications/%{name}.desktop
 
 
 %changelog
+* Sun Dec 20 2026 Tarulia <mihawk.90+git@googlemail.com> - 2.1.0-1
+- new version
+
 * Fri Feb 06 2026 Tarulia <mihawk.90+git@googlemail.com> - 1.18.3-1
 - new version
 
